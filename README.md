@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-complete-1A7F37?style=flat-square" alt="status">
-  <img src="https://img.shields.io/badge/Flutter-3.24%2B-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Flutter-3.50%2B-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
   <img src="https://img.shields.io/badge/Dart-3.5%2B-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/backend-Laravel%20API-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel API">
 </p>
@@ -69,7 +69,7 @@ The app talks to the [Laravel API backend](https://github.com/nncast/laravel-bar
 
 | Category | Details |
 | --- | --- |
-| Framework | Flutter 3.24 or later (Dart 3.5+) |
+| Framework | Flutter 3.50 or later (Dart 3.5+) |
 | State management | Provider |
 | Networking | `http`, token auth (Laravel Sanctum) |
 | Local storage | `shared_preferences` (session token) |
@@ -82,7 +82,7 @@ The app talks to the [Laravel API backend](https://github.com/nncast/laravel-bar
 
 | Tool | Download |
 | --- | --- |
-| Flutter SDK 3.24 or later | [flutter.dev](https://docs.flutter.dev/get-started/install) |
+| Flutter SDK 3.50 or later | [flutter.dev](https://docs.flutter.dev/get-started/install) |
 | Android Studio or VS Code | [Android Studio](https://developer.android.com/studio) · [VS Code](https://code.visualstudio.com/) |
 | The API backend, running | [laravel-barangay-service-request-api](https://github.com/nncast/laravel-barangay-service-request-api#quick-setup) |
 
