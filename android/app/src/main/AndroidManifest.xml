@@ -5,6 +5,7 @@
     <!-- usesCleartextTraffic: the API runs on plain http:// on the local network. -->
     <application
         android:label="Barangay Services"
+        android:allowBackup="false"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:usesCleartextTraffic="true">
